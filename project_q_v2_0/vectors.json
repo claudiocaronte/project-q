@@ -1,0 +1,42 @@
+{
+  "format": "project-q-research-v1.2",
+  "warning": "NOT A PRODUCTION CONSENSUS SPEC",
+  "valid_chain": {
+    "network": "project-q-utxo-experiment-v0.3",
+    "blocks": [
+      {
+        "height": 0,
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "timestamp": 1730000000,
+        "nonce": 223,
+        "miner": "qdev1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "transactions": [],
+        "hash": "00fce5827eb6e0ca2c661ea7d2489785b1e8505f213e2b49423c35d4b40a4124"
+      },
+      {
+        "height": 1,
+        "previous": "00fce5827eb6e0ca2c661ea7d2489785b1e8505f213e2b49423c35d4b40a4124",
+        "timestamp": 1730000001,
+        "nonce": 606,
+        "miner": "qdev1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "transactions": [],
+        "hash": "00da5d0740103aa73ece6b4d75b61c017db44f852419aa50e73830bd19f57fda"
+      },
+      {
+        "height": 2,
+        "previous": "00da5d0740103aa73ece6b4d75b61c017db44f852419aa50e73830bd19f57fda",
+        "timestamp": 1730000002,
+        "nonce": 95,
+        "miner": "qdev1aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "transactions": [],
+        "hash": "001a2a4c4e08d6c5541ba948f1da1b521e78cfec93f1a445ecb4da6a6d183a2d"
+      }
+    ]
+  },
+  "expected_issued_atomic": 15000000000,
+  "expected_hashes": [
+    "00fce5827eb6e0ca2c661ea7d2489785b1e8505f213e2b49423c35d4b40a4124",
+    "00da5d0740103aa73ece6b4d75b61c017db44f852419aa50e73830bd19f57fda",
+    "001a2a4c4e08d6c5541ba948f1da1b521e78cfec93f1a445ecb4da6a6d183a2d"
+  ]
+}
